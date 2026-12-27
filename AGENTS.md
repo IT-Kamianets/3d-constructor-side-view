@@ -4,7 +4,7 @@ This repository starts a **Side View** game on the **IT Kamianets 3D Engine**: v
 
 For games viewed from the side, including platformers, metroidvanias, action games, and sandbox games.
 
-It holds an empty Unity project (Universal 3D template, Unity **6000.6**): one scene, `Assets/Scenes/Main.unity`, the URP settings, `Packages/manifest.json` and `ProjectSettings/`. Everything else is built from this guide.
+It holds an empty Unity project (Universal 3D template, Unity **6000.7**): one scene, `Assets/Scenes/Main.unity`, the URP settings, `Packages/manifest.json` and `ProjectSettings/`. Everything else is built from this guide.
 
 ## Read first
 
@@ -14,7 +14,7 @@ It holds an empty Unity project (Universal 3D template, Unity **6000.6**): one s
 
 ## 1. Open the Unity project
 
-1. In Unity Hub: Add › this repository's folder, and open it with Unity **6000.6** (the first import takes a minute; `Library/` is rebuilt locally and never committed).
+1. In Unity Hub: Add › this repository's folder, and open it with Unity **6000.7** (the first import takes a minute; `Library/` is rebuilt locally and never committed).
 2. In `Project Settings › Player`, set Product Name and the application identifier (`com.itkamianets.<game>`, letters and dots only) for the game.
 3. The project has no project-wide input actions asset on purpose: all input comes from `3d-unity-input`'s `EngineInput` (step 2).
 
